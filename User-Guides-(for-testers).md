@@ -1,5 +1,3 @@
-# Report Bugs (for testers)
-
 Zalora Capture (ZC) provide a tool which help testers record their test session, and reporting a bugs from Chrome browser.
 
 
