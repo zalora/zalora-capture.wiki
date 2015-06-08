@@ -10,7 +10,7 @@ Enter your JIRA username/password to log in.
 
 
 #### 2. Start session
-At the logged in the screen, click on "Start Session" to start your test session.
+After logged in, click on "Start Session" to start your test session.
 
 ![](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_16-56-37.png)
 
