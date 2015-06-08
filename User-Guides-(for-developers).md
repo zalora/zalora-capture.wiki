@@ -35,6 +35,8 @@ The extension will automatically:
 
 Normally there are two types of common failures during playback.
 
-- **URL redirection timeout**: This happens when an expected URL redirection takes too long (by default, greater than 40 secs). It could be caused by several reasons: 1. The element you've interacted with doesn't go to the original URL any more. 2. The new URL takes too long until it finishes loading.
+- **URL redirection timeout**: This happens when an expected URL redirection takes too long (by default, greater than 40 secs). It could be caused by several reasons: 
+1. The element you've interacted with doesn't go to the original URL any more. 
+2. The new URL takes too long until it finishes loading.
 
 - **Dom element couldn't be located**: Since the fragility of web UI testing, once the dom elements are changed, it's possible that we couldn't locate the element anymore. Normally RPF retries to find the element for 6 secs by default until it reports the error.
