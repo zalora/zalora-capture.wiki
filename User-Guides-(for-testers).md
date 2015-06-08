@@ -2,7 +2,7 @@ Zalora Capture (ZC) provides a tool which helps testers record their test sessio
 
 
 #### 1. Log in
-After installing the extension, in your testing page, click on Zalora Capture icon in the browse navigation bar to get started. You'll see this popup.
+After installing the extension, in your testing page, click on Zalora Capture icon in the browser navigation to get started. You'll see this popup.
 
 ![Popup](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_16-55-13.png)
 
@@ -16,7 +16,7 @@ At the logged in the screen, click on "Start Session" to start your test session
 
 Note: 
 
-* When you have clicked on this button, the color of Zalora Capture icon changes to red (indicates that you are in test session).
+* When you click on this button, the color of Zalora Capture icon changes to red (indicates that you are in test session).
 
 ![](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_16-57-44.png)
 
@@ -71,7 +71,7 @@ Click on "Stop Session" button, when all your jobs are done.
 
 ##### How recording works
 The extension injects a content script in the tab under record which
-- Adds event listeners to dom events including mousedown, mouseover, mouseout, change, submit, keydown, dlbclick, and mouseup. All of the listeners are registered on document object in capturing phase, which guarantees we could intercept the events on most of the sites.
+- Adds event listeners to dom events including mousedown, mouseover, mouseout, change, submit, keydown, dbclick, and mouseup. All of the listeners are registered on document object in capturing phase, which guarantees we could intercept the events on most of the sites.
 - When an event is caught, the content script will send info back to the background page including action, element locating related info,  iframe info etc.
 
 ##### What are recorded?
