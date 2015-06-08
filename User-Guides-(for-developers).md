@@ -2,15 +2,14 @@ Zalora Capture (ZC) provides a playback feature which helps developers reproduce
 
 
 #### 1. Log in
-After installing the extension, in your testing page, click on Zalora Capture icon in the browse navigation bar to get started. You'll see this popup.
+After installing the extension, in your testing page, click on Zalora Capture icon in the browser navigation to get started. You'll see this popup.
 
 ![Popup](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_16-55-13.png)
 
 Enter your JIRA username/password to log in.
 
-
 #### 2. Playback
-At the logged in screen, click on "Playback" to start your test session.
+After logged in, click on "Playback" to start your test session.
 
 ![](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_16-56-37.png)
 
@@ -36,7 +35,7 @@ The extension will automatically:
 Normally there are two types of common failures during playback.
 
 - **URL redirection timeout**: This happens when an expected URL redirection takes too long (by default, greater than 40 secs). It could be caused by several reasons: 
-  - The element you've interacted with doesn't go to the original URL any more. 
+  - The element you've interacted with doesn't go to the original URL anymore. 
   - The new URL takes too long until it finishes loading.
 
 - **Dom element couldn't be located**: Since the fragility of web UI testing, once the dom elements are changed, it's possible that we couldn't locate the element anymore. Normally RPF retries to find the element for 6 secs by default until it reports the error.
