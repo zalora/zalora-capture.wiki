@@ -31,7 +31,7 @@ The extension will automatically:
 - Receives the result and either retries it or continues with the next command.
 - Returns either a pass or failure when done.
 
-###### The failures
+##### The failures
 
 Normally there are two types of common failures during playback.
 
