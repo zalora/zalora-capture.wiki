@@ -27,6 +27,27 @@ Note:
 Do your works on your testing page.
 
 
+##### How recording works
+The extension injects a content script in the tab under record which
+- Adds event listeners to dom events including mousedown, mouseover, mouseout, change, submit, keydown, dlbclick, and mouseup. All of the listeners are registered on document object in capturing phase, which guarantees we could intercept the events on most of the sites.
+- When an event is caught, the content script will send info back to the background page including action, element locating related info,  iframe info etc.
+
+##### What are recorded?
+- The common actions while users are interacting with page, for example the clicks, types, selects, etc.
+- The dom element's information which is used to locate it while playback.
+- The data inputs like a query.
+
+##### What are NOT recorded?
+- The extension can only record Dom level events/elements, that said, anything outside the target page can not be recorded. For example, the browser back button, address bar etc.
+- Flash can not be recorded.
+- The keyboard strokes are not recorded, for example, "Enter" key. This excludes the typings in input boxes.
+- Mouse wheel, right mouse click can not be recorded.
+- Complex scenarios, for example, elements within dynamically created iframes can not be recorded.
+
+##### Limitation
+
+The extension currently only supports recording one Chrome tab at a time.
+
 #### 3. Report bug
 
 When you have found a bug, click the Zalora Capture icon, then click "Report Bug" button on the popup.
@@ -67,3 +88,7 @@ Click on "Stop Session" button, when all your jobs are done.
 
 ![](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_17-30-01.png)
 
+
+#### References:
+
+- RPF https://sites.google.com/site/rpfwiki/about/basic-functionalities/new
