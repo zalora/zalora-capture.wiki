@@ -1,7 +1,7 @@
 Zalora Capture (ZC) provides a tool which helps testers record their test session, and reporting bugs from Chrome browser.
 
 
-#### 1. Get started 
+#### 1. Log in
 After installing the extension, in your testing page, click on Zalora Capture icon in the browse navigation bar to get started. You'll see this popup.
 
 ![Popup](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_16-55-13.png)
