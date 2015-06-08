@@ -23,3 +23,18 @@ Select the issue in your project contains the playback scripts. If it exists, th
 Click on "Playback" button, to replay the tester's session:
 
 ![](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_17-31-00.png)
+
+The extension will automatically:
+- Opens a new tab and get content script injected.
+- Parses the script and forms a list of commands. (for example: click..., type.. etc.)
+- Sends a request to content script listener to execute command by command in the tab.
+- Receives the result and either retries it or continues with the next command.
+- Returns either a pass or failure when done.
+
+###### The failures
+
+Normally there are two types of common failures during playback.
+
+- **URL redirection timeout**: This happens when an expected URL redirection takes too long (by default, greater than 40 secs). It could be caused by several reasons: 1. The element you've interacted with doesn't go to the original URL any more. 2. The new URL takes too long until it finishes loading.
+
+- **Dom element couldn't be located**: Since the fragility of web UI testing, once the dom elements are changed, it's possible that we couldn't locate the element anymore. Normally RPF retries to find the element for 6 secs by default until it reports the error.
