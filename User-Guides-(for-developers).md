@@ -1,4 +1,4 @@
-Zalora Capture (ZC) provides a playback feature which helps developers reproduce the issue created by testers.
+Zalora Capture (ZC) provides a playback feature which helps developers reproduce issues created by testers.
 
 
 #### 1. Log in
@@ -15,7 +15,7 @@ After logged in, click on "Playback" to start your test session.
 
 A playback dialog will be displayed.
 
-Select the issue in your project contains playback script. If it exists, there are several data about this issue:
+Select the issue in your project contains playback script. If it exists, there are several data of this issue:
 - **Start URL**: The URL the tester started to test on.
 - **User actions**: A chain of actions which tester does, to procedure the issue.
 - **Screenshots**: Screenshot per recorded action.
