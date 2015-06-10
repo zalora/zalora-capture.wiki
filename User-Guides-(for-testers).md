@@ -66,6 +66,7 @@ Click on "Stop Session" button, when all your jobs are done.
 
 ![](https://github.com/zalora/zalora-capture/raw/master/docs/images/2015-06-05_17-30-01.png)
 
+Recommendation: A session should contain the number of issues as small as possible. Because with last issues, there are a lot of session information step by step which might make developers confuse, and it's very hard to reproduce the issue. Previous steps maybe don't relate to the later issue.
 
 #### FAQs
 
@@ -89,6 +90,7 @@ The extension injects a content script in the tab under record which
 ##### Limitation
 
 The extension currently only supports recording one Chrome tab at a time.
+
 #### References:
 
 - RPF https://sites.google.com/site/rpfwiki/about/basic-functionalities/new
