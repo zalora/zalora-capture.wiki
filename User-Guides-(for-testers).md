@@ -69,6 +69,7 @@ Click on "Stop Session" button, when all your jobs are done.
 #### Note
 - Recommendation: A session should contain the number of issues as small as possible. Because with last issues, there are a lot of session information step by step which might make developers confuse, and it's very hard to reproduce the issue. Previous steps maybe don't relate to the later issue.
 - When the page changes URL, make sure that this page is loaded completely (until you see the yellow border again). So, the recorder can work properly.
+- You can choose between reporting bugs directly or inside a session, it depend on your test cases. In many cases, if you report bugs inside a session (start with clicking on "Start session" button), we can have more useful information about what tester actually done to reproduce the issue.
 
 #### FAQs
 
